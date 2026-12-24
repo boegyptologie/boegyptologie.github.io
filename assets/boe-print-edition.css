@@ -38,7 +38,6 @@
 }
 
 .print-gallery figure { margin: 0; min-width: 0; }
-.print-gallery figcaption { margin-top: .35rem; font-size: .88rem; line-height: 1.25; }
 
 .print-gallery a {
   display: block;
@@ -73,7 +72,6 @@
 .print-photo-dialog::backdrop { background: rgb(0 0 0 / 70%); }
 .print-photo-dialog form { margin: 0 0 .45rem; text-align: right; }
 .print-photo-dialog figure { margin: 0; text-align: center; }
-.print-photo-dialog figcaption { margin-top: .35rem; font-size: .9rem; }
 
 .print-photo-dialog img {
   display: block;
@@ -95,3 +93,33 @@
   line-height: 1.15;
   cursor: pointer;
 }
+
+/* Same rotating book as Pratiques & pratiques, sized for the BOE hardcover. */
+.print-layout { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); align-items:center; gap:clamp(1rem,4vw,2.5rem); margin-block:1.4rem; }
+.print-copy { min-width:0; }
+.print-copy > p:first-child { margin-top:0; }
+.print-copy .print-gallery { max-inline-size:100%; margin-bottom:0; }
+.book-figure { margin:0; min-width:0; text-align:center; }
+.book-view{--w:min(245px,60vw);--h:calc(var(--w)*1.417);--th:calc(var(--w)*.0875);position:relative;display:grid;place-items:center;min-height:calc(var(--h) + 52px);height:auto;perspective:1100px;touch-action:pan-y;cursor:grab;outline-offset:3px;user-select:none;-webkit-user-select:none}
+.book-view:active{cursor:grabbing}
+.book-model{position:relative;width:var(--w);height:var(--h);transform-style:preserve-3d;transform:rotateX(-8deg) rotateY(26deg);transition:transform .35s ease}
+.book-model.dragging,.book-model.spinning{transition:none}
+.book-face{position:absolute;display:block;backface-visibility:hidden;overflow:hidden;background:#fff;box-shadow:inset 0 0 1px rgba(0,0,0,.25)}
+.book-face img{width:100%;height:100%;max-width:none;display:block;object-fit:fill;pointer-events:none}
+.book-front,.book-back{width:var(--w);height:var(--h);left:0;top:0}
+.book-front{transform:translateZ(calc(var(--th)/2))}
+.book-back{transform:rotateY(180deg) translateZ(calc(var(--th)/2))}
+.book-spine,.book-edge{width:var(--th);height:var(--h);left:calc((var(--w) - var(--th))/2);top:0}
+.book-spine{transform:rotateY(-90deg) translateZ(calc(var(--w)/2))}
+.book-edge{transform:rotateY(90deg) translateZ(calc(var(--w)/2));background:repeating-linear-gradient(90deg,#f7f5eb 0px,#f7f5eb 1px,#dddacc 1.4px,#f1eee5 2px)}
+.book-top,.book-bottom{width:var(--w);height:var(--th);left:0;top:calc((var(--h) - var(--th))/2);background:repeating-linear-gradient(0deg,#f7f5eb 0px,#f7f5eb 1px,#dddacc 1.4px,#f1eee5 2px)}
+.book-top{transform:rotateX(90deg) translateZ(calc(var(--h)/2))}
+.book-bottom{transform:rotateX(-90deg) translateZ(calc(var(--h)/2))}
+.book-view:focus-visible { outline:2px solid var(--accent-red); }
+@media (max-width:680px) {
+  .print-layout { grid-template-columns:1fr; gap:1rem; }
+  .print-gallery { max-inline-size:min(23rem,100%) !important; }
+  .book-figure { grid-row:1; }
+  .book-view { --w:min(245px,60vw); min-height:calc(var(--h) + 32px); }
+}
+@media (prefers-reduced-motion:reduce) { .book-model { transition:none !important; } }
