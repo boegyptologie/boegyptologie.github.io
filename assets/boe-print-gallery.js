@@ -4,7 +4,6 @@
   if (typeof dialog?.showModal !== 'function') return;
 
   const preview = dialog.querySelector('img');
-  const caption = dialog.querySelector('figcaption');
   let currentPhoto;
 
   gallery.addEventListener('click', (event) => {
@@ -14,7 +13,7 @@
     const thumbnail = link.querySelector('img');
     preview.alt = thumbnail.alt;
     preview.src = link.href;
-    caption.textContent = link.nextElementSibling.textContent;
+    dialog.setAttribute('aria-label', thumbnail.alt);
     currentPhoto = link;
     dialog.showModal();
     event.preventDefault();
