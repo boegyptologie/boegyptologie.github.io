@@ -125,9 +125,10 @@ def build_page(path, source):
         head=replace_meta(head,'DC.identifier','doi:'+article['identifier']['value'])
         head=replace_meta(head,'DC.date',article['datePublished'])
         head=replace_meta(head,'DC.subject','; '.join(article.get('keywords',[])))
-        # Keep the U23 pilot PDF and the existing Zenodo PDFs; no file is changed.
-        pdf=citations['citation_pdf_url']
-        head=article_pdf(head,pdf)
+        # Scheduled announcements have no public full text or PDF yet.
+        pdf=citations.get('citation_pdf_url')
+        if pdf:
+            head=article_pdf(head,pdf)
         for node in nodes:
             if node.get('@type')=='WebPage':node['mainEntity']=ref(article['@id'])
     elif rel.endswith('/numeros.html'):
@@ -136,8 +137,9 @@ def build_page(path, source):
         nodes.extend(copy.deepcopy(list(volumes.values())))
         for row in DATA['articles']:
             nodes.extend(copy.deepcopy([row['issue'],row['article']]))
+        index_rows=sorted(DATA['articles'], key=lambda a: (-int(a['volume']['volumeNumber']), int(a['issue']['issueNumber'])))
         if page:
-            page['mainEntity']={'@type':'ItemList','numberOfItems':len(DATA['articles']),'itemListElement':[{'@type':'ListItem','position':i+1,'item':ref(a['article']['@id'])} for i,a in enumerate(DATA['articles'])]}
+            page['mainEntity']={'@type':'ItemList','numberOfItems':len(index_rows),'itemListElement':[{'@type':'ListItem','position':i+1,'item':ref(a['article']['@id'])} for i,a in enumerate(index_rows)]}
     if rel in DATA['rosterPages']:
         if page:page['mentions']=[ref(p['node']['@id']) for p in DATA['people']]
         nodes.extend(copy.deepcopy([p['node'] for p in DATA['people']]))
@@ -206,7 +208,8 @@ def validate_publication_pdf(publication):
 def generate(check=False):
     planned={}
     for article in DATA['articles']:
-        for key in ('notice', 'reader'):
+        required=('notice',) if article.get('status')=='scheduled' else ('notice','reader')
+        for key in required:
             if not (ROOT / article[key]).is_file():
                 raise ValueError(f'Missing publication page: {article[key]}')
         validate_publication_pdf(article)
@@ -228,3 +231,4 @@ if __name__=='__main__':
     changed=generate(args.check)
     print(json.dumps({'mode':'check' if args.check else 'write','changed':changed},ensure_ascii=False))
     raise SystemExit(1 if args.check and changed else 0)
+
