@@ -88,9 +88,10 @@
       "name": "Bibliothèque Ouverte des Mondes Anciens",
       "alternateName": "BOMA",
       "logo": "https://boegyptologie.github.io/assets/boma-logo.png",
-      "description": "Maison d’édition associative, indépendante et à but non lucratif établie en France (association loi 1901).",
+      "description": "Maison d’édition associative, indépendante et à but non lucratif établie en France (association loi 1901). Elle publie BOE et Pratiques et pratiques et encourage la bibliodiversité, l’expérimentation éditoriale et la diffusion pérenne en accès ouvert.",
       "sameAs": [
-        "https://www.idref.fr/296864633"
+        "https://www.idref.fr/296864633",
+        "https://pratiquesetpratiques.github.io/#boma"
       ],
       "publishingPrinciples": [
         "https://boegyptologie.github.io/fr/politique-editoriale.html",
@@ -99,6 +100,45 @@
       "correctionsPolicy": [
         "https://boegyptologie.github.io/fr/politique-editoriale.html#corrections",
         "https://boegyptologie.github.io/en/editorial-policy-statement.html#corrections"
+      ],
+      "subjectOf": [
+        {
+          "@type": "ScholarlyArticle",
+          "@id": "https://pratiquesetpratiques.github.io/articles/2026-9/#article",
+          "url": "https://pratiquesetpratiques.github.io/articles/2026-9/",
+          "headline": "Bibliothèque ouverte des mondes anciens (BOMA): Initial Milestones of an Independent Open-Access Non-Profit Publishing Initiative",
+          "author": [
+            {
+              "@type": "Person",
+              "name": "Edson Poiati Filho",
+              "sameAs": "https://orcid.org/0009-0003-5281-8429"
+            }
+          ],
+          "inLanguage": "en",
+          "datePublished": "2026-07-16",
+          "identifier": {
+            "@type": "PropertyValue",
+            "propertyID": "DOI",
+            "value": "10.5281/zenodo.19255097"
+          },
+          "sameAs": [
+            "https://doi.org/10.5281/zenodo.19255097",
+            "https://zenodo.org/records/19255097"
+          ],
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "isAccessibleForFree": true,
+          "about": {
+            "@id": "https://boegyptologie.github.io/#boma"
+          },
+          "isPartOf": {
+            "@id": "https://pratiquesetpratiques.github.io/#journal",
+            "@type": "Periodical",
+            "name": "Pratiques et pratiques",
+            "issn": "3130-3757",
+            "url": "https://pratiquesetpratiques.github.io/fr/about.html"
+          },
+          "description": "Study of the initial development of BOMA, including its volunteer-based zero-cost model, editorial experimentation, bibliodiversity, open-source tools, digital preservation, and its two journals BOE and Pratiques et pratiques."
+        }
       ]
     },
     {
@@ -368,18 +408,42 @@
       "hasPart": [
         {
           "@type": "WebPageElement",
+          "@id": "https://boegyptologie.github.io/en/editorial-policy-statement.html#aims-scope",
+          "url": "https://boegyptologie.github.io/en/editorial-policy-statement.html#aims-scope",
+          "name": "Aims and Scope",
+          "description": "Independent open-access journal covering all fields of Egyptology, for researchers, students and informed enthusiasts; accepts seven languages and others upon request.",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "WebPageElement",
           "@id": "https://boegyptologie.github.io/en/editorial-policy-statement.html#peer-review",
           "url": "https://boegyptologie.github.io/en/editorial-policy-statement.html#peer-review",
-          "name": "Peer review policy",
-          "description": "Initial editorial screening followed by double-blind review of research articles by two independent experts.",
+          "name": "Peer Review Policy",
+          "description": "Editorial screening followed by double-blind review by two independent experts for research articles, including supplementary materials. Estimated submission-to-publication time of four months. Editorials and biographical notices are not peer reviewed; book reviews are assessed by the editorial committee.",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://boegyptologie.github.io/en/editorial-policy-statement.html#open-access",
+          "url": "https://boegyptologie.github.io/en/editorial-policy-statement.html#open-access",
+          "name": "Open Access",
+          "description": "Full texts available immediately upon publication without payment, registration or embargo; optional print edition.",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://boegyptologie.github.io/en/editorial-policy-statement.html#copyright",
+          "url": "https://boegyptologie.github.io/en/editorial-policy-statement.html#copyright",
+          "name": "Copyright and License",
+          "description": "Authors retain their rights; unless otherwise stated, works are licensed under CC BY 4.0 with attribution to the author and source.",
           "inLanguage": "en"
         },
         {
           "@type": "WebPageElement",
           "@id": "https://boegyptologie.github.io/en/editorial-policy-statement.html#ethics",
           "url": "https://boegyptologie.github.io/en/editorial-policy-statement.html#ethics",
-          "name": "Publication ethics",
-          "description": "Authors disclose conflicts of interest and reviewers with a conflict recuse themselves. BOE follows COPE ethical principles.",
+          "name": "Publication Ethics",
+          "description": "COPE principles, scholarly integrity, disclosure of conflicts and funding, authorship reflecting contributions, confidentiality and reviewer recusal when conflicted.",
           "inLanguage": "en"
         },
         {
@@ -387,42 +451,76 @@
           "@id": "https://boegyptologie.github.io/en/editorial-policy-statement.html#endogeny",
           "url": "https://boegyptologie.github.io/en/editorial-policy-statement.html#endogeny",
           "name": "Endogeny",
-          "description": "Research articles authored by committee members follow the same review process and receive no preferential treatment.",
+          "description": "Committee members’ research articles receive identical review without preferential treatment; policy sets a 25% annual cap and a minimum of five research articles per year.",
           "inLanguage": "en"
         },
         {
           "@type": "WebPageElement",
           "@id": "https://boegyptologie.github.io/en/editorial-policy-statement.html#corrections",
           "url": "https://boegyptologie.github.io/en/editorial-policy-statement.html#corrections",
-          "name": "Corrections and retractions",
-          "description": "Corrections and retractions are published as separate records on Zenodo with their own DOIs.",
+          "name": "Corrections and Retractions",
+          "description": "Separate Zenodo notices with their own DOI, cross-referencing and a visible warning on the journal website.",
           "inLanguage": "en"
         },
         {
           "@type": "WebPageElement",
           "@id": "https://boegyptologie.github.io/en/editorial-policy-statement.html#archiving",
           "url": "https://boegyptologie.github.io/en/editorial-policy-statement.html#archiving",
-          "name": "Archiving and preservation",
-          "description": "The final published version of each article is deposited on Zenodo and assigned a DOI.",
+          "name": "Archiving and Preservation",
+          "description": "Final version archived on Zenodo with DOI; self-archiving of all versions permitted without embargo under CC BY 4.0, linking to the final DOI where applicable.",
           "inLanguage": "en"
         },
         {
           "@type": "WebPageElement",
           "@id": "https://boegyptologie.github.io/en/editorial-policy-statement.html#fees",
           "url": "https://boegyptologie.github.io/en/editorial-policy-statement.html#fees",
-          "name": "Publication fees",
-          "description": "There are no submission, review or publication fees.",
+          "name": "Publication Fees",
+          "description": "No submission, review or publication fees; no paid expedited processing.",
           "inLanguage": "en"
         },
         {
           "@type": "WebPageElement",
-          "@id": "https://boegyptologie.github.io/en/editorial-policy-statement.html#open-access",
-          "url": "https://boegyptologie.github.io/en/editorial-policy-statement.html#open-access",
-          "name": "Open access",
-          "description": "Full texts are available immediately upon publication without payment or embargo.",
+          "@id": "https://boegyptologie.github.io/en/editorial-policy-statement.html#revenue",
+          "url": "https://boegyptologie.github.io/en/editorial-policy-statement.html#revenue",
+          "name": "Revenue Model",
+          "description": "No advertising or sponsorship. Support from BOMA and, where offered, proceeds from annual print volumes contributing to operating costs.",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://boegyptologie.github.io/en/editorial-policy-statement.html#editorial-committee",
+          "url": "https://boegyptologie.github.io/en/editorial-policy-statement.html#editorial-committee",
+          "name": "Editorial Committee",
+          "description": "Composition and publication directorship of the journal.",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://boegyptologie.github.io/en/editorial-policy-statement.html#scientific-committee",
+          "url": "https://boegyptologie.github.io/en/editorial-policy-statement.html#scientific-committee",
+          "name": "Scientific Committee",
+          "description": "Researchers in Egyptology and related disciplines who may review articles according to their expertise and availability.",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "WebPageElement",
+          "@id": "https://boegyptologie.github.io/en/editorial-policy-statement.html#contact",
+          "url": "https://boegyptologie.github.io/en/editorial-policy-statement.html#contact",
+          "name": "Contact",
+          "description": "Email and postal contact details for the journal.",
           "inLanguage": "en"
         }
-      ]
+      ],
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "@id": "https://doi.org/10.5281/zenodo.22277253",
+        "url": "https://doi.org/10.5281/zenodo.22277253",
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "DOI",
+          "value": "10.5281/zenodo.22277253"
+        }
+      }
     },
     {
       "@type": "Person",

@@ -7,9 +7,10 @@
     "name": "Bibliothèque Ouverte des Mondes Anciens",
     "alternateName": "BOMA",
     "logo": "https://boegyptologie.github.io/assets/boma-logo.png",
-    "description": "Maison d’édition associative, indépendante et à but non lucratif établie en France (association loi 1901).",
+    "description": "Maison d’édition associative, indépendante et à but non lucratif établie en France (association loi 1901). Elle publie BOE et Pratiques et pratiques et encourage la bibliodiversité, l’expérimentation éditoriale et la diffusion pérenne en accès ouvert.",
     "sameAs": [
-      "https://www.idref.fr/296864633"
+      "https://www.idref.fr/296864633",
+      "https://pratiquesetpratiques.github.io/#boma"
     ],
     "publishingPrinciples": [
       "https://boegyptologie.github.io/fr/politique-editoriale.html",
@@ -18,6 +19,45 @@
     "correctionsPolicy": [
       "https://boegyptologie.github.io/fr/politique-editoriale.html#corrections",
       "https://boegyptologie.github.io/en/editorial-policy-statement.html#corrections"
+    ],
+    "subjectOf": [
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://pratiquesetpratiques.github.io/articles/2026-9/#article",
+        "url": "https://pratiquesetpratiques.github.io/articles/2026-9/",
+        "headline": "Bibliothèque ouverte des mondes anciens (BOMA): Initial Milestones of an Independent Open-Access Non-Profit Publishing Initiative",
+        "author": [
+          {
+            "@type": "Person",
+            "name": "Edson Poiati Filho",
+            "sameAs": "https://orcid.org/0009-0003-5281-8429"
+          }
+        ],
+        "inLanguage": "en",
+        "datePublished": "2026-07-16",
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "DOI",
+          "value": "10.5281/zenodo.19255097"
+        },
+        "sameAs": [
+          "https://doi.org/10.5281/zenodo.19255097",
+          "https://zenodo.org/records/19255097"
+        ],
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "isAccessibleForFree": true,
+        "about": {
+          "@id": "https://boegyptologie.github.io/#boma"
+        },
+        "isPartOf": {
+          "@id": "https://pratiquesetpratiques.github.io/#journal",
+          "@type": "Periodical",
+          "name": "Pratiques et pratiques",
+          "issn": "3130-3757",
+          "url": "https://pratiquesetpratiques.github.io/fr/about.html"
+        },
+        "description": "Study of the initial development of BOMA, including its volunteer-based zero-cost model, editorial experimentation, bibliodiversity, open-source tools, digital preservation, and its two journals BOE and Pratiques et pratiques."
+      }
     ]
   },
   "journal": {
@@ -1867,76 +1907,136 @@
   "policySections": {
     "fr/politique-editoriale.html": [
       [
+        "objectifs",
+        "Objectifs et champ de la revue",
+        "Revue scientifique indépendante en libre accès, ouverte à tous les domaines de l’égyptologie, aux chercheurs, étudiants et amateurs éclairés ; accepte sept langues et d’autres sur demande."
+      ],
+      [
         "evaluation",
         "Politique d’évaluation",
-        "Sélection éditoriale puis évaluation des articles de recherche par deux experts indépendants en double insu."
-      ],
-      [
-        "ethique",
-        "Éthique de publication",
-        "Déclaration des conflits d’intérêts et récusation des évaluateurs concernés. La revue suit les principes éthiques du COPE."
-      ],
-      [
-        "endogenie",
-        "Endogénie",
-        "Les articles de recherche des membres des comités sont soumis au même processus d’évaluation et ne bénéficient d’aucun traitement préférentiel."
-      ],
-      [
-        "corrections",
-        "Corrections et rétractations",
-        "Les avis de correction ou de rétractation font l’objet d’un dépôt distinct sur Zenodo avec son propre DOI."
-      ],
-      [
-        "archivage",
-        "Archivage et conservation",
-        "La version finale de chaque article est déposée sur Zenodo et reçoit un DOI."
-      ],
-      [
-        "frais",
-        "Frais de publication",
-        "Aucun frais de soumission, d’évaluation ou de publication."
+        "Sélection éditoriale, puis double insu par deux experts indépendants pour les articles de recherche, annexes comprises. Délai estimé de quatre mois entre soumission et publication. Les éditoriaux et notices biographiques ne sont pas évalués par les pairs ; les comptes rendus sont examinés par le comité éditorial."
       ],
       [
         "acces-libre",
         "Accès libre",
-        "Les textes sont accessibles intégralement dès la publication, sans paiement ni embargo."
+        "Accès intégral aux articles dès publication sans paiement, inscription ni embargo ; édition imprimée facultative."
+      ],
+      [
+        "droits",
+        "Droits d’auteur et licence",
+        "Les auteurs conservent leurs droits ; sauf mention contraire, diffusion sous CC BY 4.0, avec attribution à l’auteur et à la source."
+      ],
+      [
+        "ethique",
+        "Éthique de publication",
+        "Principes du COPE, intégrité scientifique, déclaration des conflits d’intérêts et financements, contributions effectives, confidentialité et récusation en cas de conflit."
+      ],
+      [
+        "endogenie",
+        "Endogénie",
+        "Même évaluation sans traitement préférentiel pour les chercheurs des comités ; la politique fixe un plafond annuel de 25 % des articles de recherche et un minimum de cinq articles de recherche par an."
+      ],
+      [
+        "corrections",
+        "Corrections et rétractations",
+        "Avis distinct sur Zenodo avec DOI propre, renvoi croisé et avertissement visible sur le site."
+      ],
+      [
+        "archivage",
+        "Archivage et conservation",
+        "Version finale sur Zenodo avec DOI ; auto-archivage libre des différentes versions, sous CC BY 4.0 et avec renvoi au DOI final lorsque pertinent."
+      ],
+      [
+        "frais",
+        "Frais de publication",
+        "Aucun frais de soumission, d’évaluation ou de publication ; aucun traitement accéléré payant."
+      ],
+      [
+        "modele",
+        "Modèle économique",
+        "Aucune publicité ni parrainage. Soutien de BOMA et, le cas échéant, vente du volume annuel imprimé pour contribuer aux frais de fonctionnement."
+      ],
+      [
+        "comite-editorial",
+        "Comité éditorial",
+        "Composition et direction de la publication de la revue."
+      ],
+      [
+        "comite-scientifique",
+        "Comité scientifique",
+        "Chercheurs en égyptologie et disciplines connexes, susceptibles d’évaluer des articles selon leur expertise et disponibilité."
+      ],
+      [
+        "coordonnees",
+        "Coordonnées",
+        "Coordonnées électroniques et postales de la revue."
       ]
     ],
     "en/editorial-policy-statement.html": [
       [
+        "aims-scope",
+        "Aims and Scope",
+        "Independent open-access journal covering all fields of Egyptology, for researchers, students and informed enthusiasts; accepts seven languages and others upon request."
+      ],
+      [
         "peer-review",
-        "Peer review policy",
-        "Initial editorial screening followed by double-blind review of research articles by two independent experts."
+        "Peer Review Policy",
+        "Editorial screening followed by double-blind review by two independent experts for research articles, including supplementary materials. Estimated submission-to-publication time of four months. Editorials and biographical notices are not peer reviewed; book reviews are assessed by the editorial committee."
+      ],
+      [
+        "open-access",
+        "Open Access",
+        "Full texts available immediately upon publication without payment, registration or embargo; optional print edition."
+      ],
+      [
+        "copyright",
+        "Copyright and License",
+        "Authors retain their rights; unless otherwise stated, works are licensed under CC BY 4.0 with attribution to the author and source."
       ],
       [
         "ethics",
-        "Publication ethics",
-        "Authors disclose conflicts of interest and reviewers with a conflict recuse themselves. BOE follows COPE ethical principles."
+        "Publication Ethics",
+        "COPE principles, scholarly integrity, disclosure of conflicts and funding, authorship reflecting contributions, confidentiality and reviewer recusal when conflicted."
       ],
       [
         "endogeny",
         "Endogeny",
-        "Research articles authored by committee members follow the same review process and receive no preferential treatment."
+        "Committee members’ research articles receive identical review without preferential treatment; policy sets a 25% annual cap and a minimum of five research articles per year."
       ],
       [
         "corrections",
-        "Corrections and retractions",
-        "Corrections and retractions are published as separate records on Zenodo with their own DOIs."
+        "Corrections and Retractions",
+        "Separate Zenodo notices with their own DOI, cross-referencing and a visible warning on the journal website."
       ],
       [
         "archiving",
-        "Archiving and preservation",
-        "The final published version of each article is deposited on Zenodo and assigned a DOI."
+        "Archiving and Preservation",
+        "Final version archived on Zenodo with DOI; self-archiving of all versions permitted without embargo under CC BY 4.0, linking to the final DOI where applicable."
       ],
       [
         "fees",
-        "Publication fees",
-        "There are no submission, review or publication fees."
+        "Publication Fees",
+        "No submission, review or publication fees; no paid expedited processing."
       ],
       [
-        "open-access",
-        "Open access",
-        "Full texts are available immediately upon publication without payment or embargo."
+        "revenue",
+        "Revenue Model",
+        "No advertising or sponsorship. Support from BOMA and, where offered, proceeds from annual print volumes contributing to operating costs."
+      ],
+      [
+        "editorial-committee",
+        "Editorial Committee",
+        "Composition and publication directorship of the journal."
+      ],
+      [
+        "scientific-committee",
+        "Scientific Committee",
+        "Researchers in Egyptology and related disciplines who may review articles according to their expertise and availability."
+      ],
+      [
+        "contact",
+        "Contact",
+        "Email and postal contact details for the journal."
       ]
     ]
   },
@@ -1964,11 +2064,27 @@
       "https://boegyptologie.github.io/fr/about.html",
       "https://boegyptologie.github.io/en/about.html",
       "https://boegyptologie.github.io/fr/politique-editoriale.html",
-      "https://boegyptologie.github.io/en/editorial-policy-statement.html"
+      "https://boegyptologie.github.io/en/editorial-policy-statement.html",
+      "https://doi.org/10.5281/zenodo.22277253"
     ],
     "externalMentions": [
       "https://ancientworldonline.blogspot.com/2025/09/forthcoming-open-access-journal.html",
       "https://www.egyptologyforum.org/EEFDigijournals.html"
+    ],
+    "publisherContext": [
+      "https://pratiquesetpratiques.github.io/articles/2026-9/",
+      "https://doi.org/10.5281/zenodo.19255097",
+      "https://pratiquesetpratiques.github.io/fr/about.html"
     ]
+  },
+  "policyReference": {
+    "@type": "CreativeWork",
+    "@id": "https://doi.org/10.5281/zenodo.22277253",
+    "url": "https://doi.org/10.5281/zenodo.22277253",
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.5281/zenodo.22277253"
+    }
   }
 }

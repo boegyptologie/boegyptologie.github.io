@@ -148,6 +148,7 @@ def build_page(path, source):
         page['about']=ref(ORIGIN+'#boe')
         if re.fullmatch(r'\d{4}-\d{2}', page.get('dateModified', '')):
             del page['dateModified']
+        page['isBasedOn'] = copy.deepcopy(DATA['policyReference'])
         page['hasPart'] = []
         ids = {attrs.get('id') for _, attrs in Tags(source[match.end():]).tags}
         for anchor, title, detail in DATA['policySections'][rel]:

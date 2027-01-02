@@ -13,3 +13,5 @@ Pour les comités, vérifier que les personnes figurent bien dans les pages publ
 Le balisage HTML est généré à partir des données communes. Les dates de publication, les DOI et les noms ne doivent pas être corrigés dans une seule copie du graphe.
 
 Pour les répertoires bibliographiques, ajouter les notices de la revue dans `journal.sameAs` après vérification de l’ISSN ; pour OpenAIRE, vérifier le DOI de chaque article via l’API officielle, puis ajouter l’URL de sa notice dans `article.sameAs` et la requête probante dans `sources`. Ne pas déclarer une indexation anticipée pour un article programmé.
+
+Le lien BOMA → article de présentation est une relation subjectOf, pas une affiliation ni une citation de chaque article BOE. Les résumés des sections de politique doivent refléter les textes publics en vigueur, et policyReference doit correspondre au DOI de la version de référence affichée. Ne pas recopier le texte intégral des documents dans les métadonnées.
