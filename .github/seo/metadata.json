@@ -1,6 +1,6 @@
 {
   "origin": "https://boegyptologie.github.io/",
-  "checkedDate": "2026-12-31",
+  "checkedDate": "2027-01-02",
   "publisher": {
     "@type": "Organization",
     "@id": "https://boegyptologie.github.io/#boma",
@@ -114,7 +114,10 @@
       "https://portal.issn.org/resource/ISSN/3129-6424",
       "https://catalogue.bnf.fr/ark:/12148/cb48736477j",
       "https://reseau-mirabel.info/revue/26849/Bibliotheque-ouverte-d-egyptologie-BOE",
-      "https://www.sudoc.fr/296288632"
+      "https://www.sudoc.fr/296288632",
+      "https://katalog.bibliothek.kit.edu/bib/1555317",
+      "https://ezb.ur.de/detail.phtml?bibid=KIT&jour_id=658473",
+      "https://ld.zdb-services.de/resource/3238042-2"
     ],
     "subjectOf": [
       {
@@ -139,7 +142,15 @@
       "https://boegyptologie.github.io/en/editorial-policy-statement.html"
     ],
     "image": "https://boegyptologie.github.io/assets/logo.png",
-    "archivedAt": "https://zenodo.org/communities/boe/"
+    "archivedAt": "https://zenodo.org/communities/boe/",
+    "identifier": [
+      {
+        "@type": "PropertyValue",
+        "propertyID": "ZDB-ID",
+        "value": "3238042-2",
+        "url": "https://ld.zdb-services.de/resource/3238042-2"
+      }
+    ]
   },
   "website": {
     "@type": "WebSite",
@@ -776,7 +787,8 @@
         "sameAs": [
           "https://doi.org/10.5281/zenodo.19086657",
           "https://zenodo.org/records/19086657",
-          "https://boegyptologie.github.io/articles/2026-1/"
+          "https://boegyptologie.github.io/articles/2026-1/",
+          "https://explore.openaire.eu/search/result?id=doi_dedup___::1ac4ea0a8993920ad7449ce329c952a3"
         ],
         "identifier": {
           "@type": "PropertyValue",
@@ -936,7 +948,8 @@
       "sources": [
         "https://zenodo.org/records/19086657",
         "https://boegyptologie.github.io/articles/2026-1/",
-        "https://boegyptologie.github.io/articles/2026-1/read/"
+        "https://boegyptologie.github.io/articles/2026-1/read/",
+        "https://api.openaire.eu/search/publications?doi=10.5281%2Fzenodo.19086657&format=json"
       ]
     },
     {
@@ -959,7 +972,8 @@
         "sameAs": [
           "https://doi.org/10.5281/zenodo.20841508",
           "https://zenodo.org/records/20841508",
-          "https://boegyptologie.github.io/articles/2026-2/"
+          "https://boegyptologie.github.io/articles/2026-2/",
+          "https://explore.openaire.eu/search/result?id=doi_dedup___::0d5fd602ac7d1d17e3ae0c92f0e62985"
         ],
         "identifier": {
           "@type": "PropertyValue",
@@ -1121,7 +1135,8 @@
       "sources": [
         "https://zenodo.org/records/20841508",
         "https://boegyptologie.github.io/articles/2026-2/",
-        "https://boegyptologie.github.io/articles/2026-2/read/"
+        "https://boegyptologie.github.io/articles/2026-2/read/",
+        "https://api.openaire.eu/search/publications?doi=10.5281%2Fzenodo.20841508&format=json"
       ]
     },
     {
@@ -1152,7 +1167,8 @@
         "sameAs": [
           "https://doi.org/10.5281/zenodo.22280762",
           "https://zenodo.org/records/22280762",
-          "https://boegyptologie.github.io/articles/2026-3/"
+          "https://boegyptologie.github.io/articles/2026-3/",
+          "https://explore.openaire.eu/search/result?id=doi_dedup___::9c00bb1469422d42c4a5f82554583ac7"
         ],
         "identifier": {
           "@type": "PropertyValue",
@@ -1318,7 +1334,8 @@
       "sources": [
         "https://zenodo.org/records/22280762",
         "https://boegyptologie.github.io/articles/2026-3/",
-        "https://boegyptologie.github.io/articles/2026-3/read/"
+        "https://boegyptologie.github.io/articles/2026-3/read/",
+        "https://api.openaire.eu/search/publications?doi=10.5281%2Fzenodo.22280762&format=json"
       ]
     },
     {
@@ -1341,7 +1358,8 @@
         "sameAs": [
           "https://doi.org/10.5281/zenodo.22730318",
           "https://zenodo.org/records/22730318",
-          "https://boegyptologie.github.io/articles/2026-4/"
+          "https://boegyptologie.github.io/articles/2026-4/",
+          "https://explore.openaire.eu/search/result?id=doi_dedup___::2630dfe961a38427ef1941169c1a2db8"
         ],
         "identifier": {
           "@type": "PropertyValue",
@@ -1503,7 +1521,8 @@
       "sources": [
         "https://zenodo.org/records/22730318",
         "https://boegyptologie.github.io/articles/2026-4/",
-        "https://boegyptologie.github.io/articles/2026-4/read/"
+        "https://boegyptologie.github.io/articles/2026-4/read/",
+        "https://api.openaire.eu/search/publications?doi=10.5281%2Fzenodo.22730318&format=json"
       ]
     },
     {
@@ -1539,7 +1558,8 @@
         "sameAs": [
           "https://doi.org/10.5281/zenodo.22377988",
           "https://zenodo.org/records/22377988",
-          "https://boegyptologie.github.io/articles/2026-5/"
+          "https://boegyptologie.github.io/articles/2026-5/",
+          "https://explore.openaire.eu/search/result?id=doi_dedup___::dc44507c4bbe595584c7bd05b96219f6"
         ],
         "identifier": {
           "@type": "PropertyValue",
@@ -1702,7 +1722,8 @@
       "sources": [
         "https://zenodo.org/records/22377988",
         "https://boegyptologie.github.io/articles/2026-5/",
-        "https://boegyptologie.github.io/articles/2026-5/read/"
+        "https://boegyptologie.github.io/articles/2026-5/read/",
+        "https://api.openaire.eu/search/publications?doi=10.5281%2Fzenodo.22377988&format=json"
       ]
     },
     {
@@ -1934,7 +1955,10 @@
       "https://portal.issn.org/resource/ISSN/3129-6424",
       "https://catalogue.bnf.fr/ark:/12148/cb48736477j",
       "https://www.sudoc.fr/296288632",
-      "https://reseau-mirabel.info/api/revues/26849"
+      "https://reseau-mirabel.info/api/revues/26849",
+      "https://katalog.bibliothek.kit.edu/bib/1555317",
+      "https://ezb.ur.de/detail.phtml?bibid=KIT&jour_id=658473",
+      "https://ld.zdb-services.de/resource/3238042-2"
     ],
     "editorialFacts": [
       "https://boegyptologie.github.io/fr/about.html",

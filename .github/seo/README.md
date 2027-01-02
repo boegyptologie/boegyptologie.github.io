@@ -11,3 +11,5 @@
 Pour les comités, vérifier que les personnes figurent bien dans les pages publiques. Toujours documenter la source d’un ORCID ou d’un profil et placer l’affiliation sur la personne. Utiliser `alumniOf` pour un diplôme documenté et réserver `sameAs` aux identités univoques. Pour les changements de politique, réviser les descriptions de `policySections` à partir des sections FR et EN publiées.
 
 Le balisage HTML est généré à partir des données communes. Les dates de publication, les DOI et les noms ne doivent pas être corrigés dans une seule copie du graphe.
+
+Pour les répertoires bibliographiques, ajouter les notices de la revue dans `journal.sameAs` après vérification de l’ISSN ; pour OpenAIRE, vérifier le DOI de chaque article via l’API officielle, puis ajouter l’URL de sa notice dans `article.sameAs` et la requête probante dans `sources`. Ne pas déclarer une indexation anticipée pour un article programmé.
